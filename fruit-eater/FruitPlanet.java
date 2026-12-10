@@ -23,21 +23,22 @@ public class FruitPlanet extends World
         Player babyAdventurer = new Player();
 
         //Add the player object to our world
-        addObject(babyAdventurer, 0, 0);
+        addObject(babyAdventurer, getWidth()/ 2, getHeight() / 2);
+        
 
         //Creo una fila de abejas separadas la misma distancia
 
         int initY = 50;
-        crearFilaAbejas(5, initY);
+        crearFilaAbejas(2, initY);
         initY = initY + 50;
-        crearFilaAbejas(5, initY);
+        crearFilaAbejas(2, initY);
         initY = initY + 50;
-        crearFilaAbejas(5, initY);
+        crearFilaAbejas(2, initY);
         initY = initY + 50;
         showText("value of y" + initY, 100, 100);
         
         for(int i = 0; i < 4; i++){
-        crearFilaAbejas(5, initY);
+        crearFilaAbejas(2, initY);
         initY = initY + 50;
         }
 
