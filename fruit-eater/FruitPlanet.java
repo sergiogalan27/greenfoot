@@ -41,7 +41,12 @@ public class FruitPlanet extends World
         crearFilaAbejas(2, initY);
         initY = initY + 50;
         }
+        createFood();
 
+    }
+    private void createFood(){
+        int randomX =Greenfoot.getRandomNumber(getWidth());
+        addObject(new Bread(), randomX, 10);
     }
 
     /**
@@ -49,6 +54,7 @@ public class FruitPlanet extends World
      * @param numObjetos cuántas abejas hay en la fila
      * @param y altura (coordenada y) de la fila
      */
+
     public void crearFilaAbejas(int numObjetos, int y)
     {
         int separacion = getWidth() / (numObjetos + 1);
